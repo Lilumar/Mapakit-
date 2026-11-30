@@ -1047,6 +1047,16 @@ body { background: var(--ds-page); }
 .mk-topbox li span{color:#c2410c;font-weight:600;margin-left:6px;font-size:13px}
 .mk-kit[data-rec="true"] h3{text-decoration:underline;text-decoration-color:#f26b21;text-decoration-thickness:3px;text-underline-offset:4px}
 .mk-recbadge{background:#f26b21}
+.mk-hero-body{display:flex;gap:16px;align-items:center;justify-content:space-between}
+.mk-hero-text{flex:1;min-width:0}
+.mk-byline{font-size:13px!important;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.9)!important;margin:12px 0 0!important}
+.mk-hero-body h1{margin-top:6px}
+.mk-hero-sub{font-size:14px!important;max-width:520px}
+.mk-hero-map{width:172px;height:138px;border-radius:14px;background:#f2f2f0;object-fit:cover;box-shadow:0 6px 20px rgba(0,0,0,.25);flex:none}
+@media (max-width:560px){.mk-hero-body{flex-direction:column-reverse;align-items:stretch}.mk-hero-map{width:100%;height:auto;max-height:150px;object-fit:contain;align-self:center}}
+@media (min-width:768px){.mk-hero-map{width:240px;height:192px}}
+.mk-hero-body{margin-top:16px}
+@media (max-width:560px){.mk-hero-body{flex-direction:column;align-items:stretch}.mk-hero-map{width:auto;max-width:100%;height:120px;align-self:flex-start;margin-top:6px}}
 html,body{margin:0;background:#f6f3ef}
 .mk-standalone{max-width:1180px;margin:0 auto;padding:16px 16px 40px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box}
 .mk-closing{font-size:12px;color:#6b6366;padding:16px 0}
